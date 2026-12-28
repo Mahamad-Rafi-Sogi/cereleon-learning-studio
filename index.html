@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f9">
+  <meta name="description" content="An independent, beginner-to-advanced AI Engineer study companion for the Cereleon AIQ assessment. Lessons, practical labs, quizzes, flashcards and timed interview practice.">
+  <title>Cereleon — AI Engineer Learning Studio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%231c2425'/%3E%3Cpath d='M27 12H17l-7 8 7 8h10l-7-8z' fill='%23d3f878'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="curriculum-foundations.js" defer></script>
+  <script src="curriculum-applied.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="mobile-scrim" id="mobile-scrim"></div>
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Cereleon learning home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M28 10H17L8 20l9 10h11L19 20z" fill="currentColor"/></svg></span>
+      <span>cereleon<span class="brand-caption">LEARNING STUDIO</span></span>
+    </a>
+    <div class="workspace-label"><span class="live-dot"></span> YOUR PERSONAL LEARNING SPACE</div>
+    <nav id="main-nav"></nav>
+    <div class="sidebar-course">
+      <div class="sidebar-course-heading"><span class="icon-small" id="sidebar-book-icon"></span><span>AI Engineer track</span><span class="tiny-tag">AIQ</span></div>
+      <p>Small steps. Real understanding.</p>
+      <div class="progress-label"><span id="sidebar-progress-label">Your learning progress</span><strong id="sidebar-progress-value">0%</strong></div>
+      <progress id="sidebar-progress" value="0" max="100" aria-labelledby="sidebar-progress-label"></progress>
+      <div class="muted small" id="sidebar-progress-detail">Start your first lesson</div>
+    </div>
+    <div class="sidebar-bottom">
+      <a href="#resources" class="sidebar-resource" id="resources-link"></a>
+      <div class="profile"><span class="avatar">AI</span><div><strong>Future AI Engineer</strong><span>Learn. Build. Explain.</span></div><span class="profile-spark" aria-hidden="true">✧</span></div>
+      <p class="independent-label">Independent study companion<br>Not an official Coforge product</p>
+    </div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left"><button class="icon-button menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false"></button><div class="breadcrumb"><span>Learning workspace</span><span aria-hidden="true">/</span><strong id="page-label">Overview</strong></div></div>
+      <div class="topbar-actions"><button class="search-trigger" id="search-open" aria-label="Search learning library"><span id="search-icon"></span><span>Search anything</span><kbd>/</kbd></button><button class="icon-button" id="theme-toggle" aria-label="Switch to dark theme"></button><span class="topbar-divider"></span><span class="track-pill"><span class="live-dot"></span> AI ENGINEER</span></div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="page-footer"><span>Built for understanding, not memorisation.</span><span>Private by default · Saved in this browser · <a href="#resources">About this material</a></span></footer>
+  </div>
+  <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title">
+    <div class="search-dialog-header"><label id="search-title" for="global-search">Search your learning library</label><button class="icon-button" id="search-close" aria-label="Close search">×</button></div>
+    <input id="global-search" type="search" placeholder="Try “RAG”, “tokens” or “prompt injection”…" autocomplete="off">
+    <div id="search-results" class="search-results" aria-live="polite"></div>
+    <div class="search-hint">Search modules, lessons and key concepts. <kbd>Esc</kbd> to close.</div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript">Please enable JavaScript to use this learning studio. All lessons run locally; no account or API key is needed.</div></noscript>
+</body>
+</html>
